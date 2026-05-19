@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每周食谱</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+    background: #f5f5f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+  }
+  .container {
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.1);
+    overflow: hidden;
+    max-width: 700px;
+    width: 100%;
+  }
+  h1 {
+    text-align: center;
+    padding: 24px;
+    background: #2c3e50;
+    color: white;
+    font-size: 24px;
+    letter-spacing: 4px;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  th {
+    background: #34495e;
+    color: white;
+    padding: 14px 16px;
+    font-size: 16px;
+    letter-spacing: 2px;
+  }
+  th:first-child { width: 16%; }
+  td {
+    padding: 12px 16px;
+    text-align: center;
+    font-size: 16px;
+    border-bottom: 1px solid #eee;
+  }
+  td:first-child {
+    font-weight: bold;
+    background: #fafafa;
+    color: #2c3e50;
+    font-size: 17px;
+  }
+  .fixed { background: #d4efdf; color: #1e7e34; font-weight: bold; }
+  .frequent { background: #fdebd0; color: #d35400; font-weight: bold; }
+  .random { background: #d6eaf8; color: #2471a3; }
+  .empty { color: #bbb; }
+  tr:last-child td { border-bottom: none; }
+  .legend {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    padding: 16px;
+    font-size: 14px;
+    color: #666;
+  }
+  .legend span {
+    display: inline-block;
+    width: 16px; height: 16px;
+    border-radius: 4px;
+    margin-right: 6px;
+    vertical-align: text-bottom;
+  }
+  .legend .l-fixed { background: #d4efdf; border: 1px solid #1e7e34; }
+  .legend .l-frequent { background: #fdebd0; border: 1px solid #d35400; }
+  .legend .l-random { background: #d6eaf8; border: 1px solid #2471a3; }
+  .footer {
+    text-align: center;
+    padding: 12px;
+    color: #999;
+    font-size: 12px;
+  }
+</style>
+</head>
+<body>
+<div class="container">
+<h1>📅 每周食谱</h1>
+<table>
+<tr><th></th><th>午餐</th><th>晚餐</th></tr>
+<tr><td>周一</td><td class="random">1食堂+罐头</td><td class="random">牛肉炒面</td></tr>
+<tr><td>周二</td><td class="frequent">1食堂</td><td class="fixed">中国汉堡</td></tr>
+<tr><td>周三</td><td class="empty">—</td><td class="fixed">饺子</td></tr>
+<tr><td>周四</td><td class="frequent">1食堂</td><td class="empty">—</td></tr>
+<tr><td>周五</td><td class="empty">—</td><td class="empty">—</td></tr>
+<tr><td>周六</td><td class="empty">—</td><td class="empty">—</td></tr>
+<tr><td>周日</td><td class="empty">—</td><td class="empty">—</td></tr>
+</table>
+<div class="legend">
+  <span class="l-fixed"></span> 固定菜
+  <span class="l-frequent"></span> 常吃菜
+  <span class="l-random"></span> 随机菜
+</div>
+<div class="footer">Meal Planner · Generated with ❤</div>
+</div>
+</body>
+</html>

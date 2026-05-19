@@ -1,0 +1,37 @@
+[
+  {
+    "name": "中国汉堡",
+    "category": "塔斯汀",
+    "max_per_week": 1,
+    "tags": [
+      "荤",
+      "快手"
+    ]
+  },
+  {
+    "name": "饺子",
+    "category": "主食",
+    "max_per_week": 1,
+    "tags": []
+  },
+  {
+    "name": "牛肉炒面",
+    "category": "兰州拉面",
+    "max_per_week": 1,
+    "tags": [
+      "荤",
+      "快手"
+    ]
+  },
+  {
+    "name": "1食堂",
+    "category": "套餐",
+    "tags": []
+  },
+  {
+    "name": "1食堂+罐头",
+    "category": "",
+    "max_per_week": 1,
+    "tags": []
+  }
+]
